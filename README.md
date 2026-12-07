@@ -1,2 +1,32 @@
-# unsc-voting-alignment
-Voting alignment among the five permanent members of the UN Security Council, 1992-2026
+# UN Security Council voting alignment (1992–2026)
+
+Group project for *Introduction to Data Analysis with Python* (Sciences Po, MPP, Fall 2026).
+
+**Authors:** Julia Boardman Cavalcanti, Kanouté Bintou, Rania Yassin
+
+## Research question
+Has the voting alignment between Russia and China, and between each of them and the US, UK and France, changed on non-unanimous UN Security Council resolutions between 1992-2010 and 2011-2026?
+
+## Hypothesis
+Since 2011, Russia and China vote the same way more often than before, while Russia's agreement with the US, UK and France falls.
+
+## Data
+- **Source:** UN Peace and Security Data Hub, "Voting records of the United Nations Security Council" (DPPA, `DPPA-SCVOTES.csv`).
+- **Content:** one row per draft resolution (2,223 rows, 1992–2026), with the countries that voted yes, no or abstain.
+- **Date downloaded:** [DATE]
+
+## Repository contents
+| File | Description |
+|---|---|
+| `DPPA-SCVOTES.csv` | Original dataset, unmodified |
+| `UNSC_voting_alignment.ipynb` | Notebook: data cleaning, analysis and visualizations |
+
+## How to run
+1. Open `UNSC_voting_alignment.ipynb` in Google Colab (use the "Open in Colab" button at the top of the notebook).
+2. Run **Runtime → Restart and run all**. The notebook reads the CSV directly from this repository, so no file upload is needed.
+
+## Cleaning summary
+- One column per permanent member (China, France, Russia, UK, US), coded 0 = yes, 1 = no, 2 = abstain (categorical labels, not numbers).
+- 1,860 unanimous resolutions removed (nothing to compare).
+- 1 resolution with no recorded vote for France removed.
+- Final table of 362 non-unanimous votes.
