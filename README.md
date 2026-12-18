@@ -12,8 +12,8 @@ Since 2011, Russia and China vote the same way more often than before, while Rus
 
 ## Data
 - **Source:** UN Peace and Security Data Hub, "Voting records of the United Nations Security Council" (DPPA, `DPPA-SCVOTES.csv`).
-- **Content:** one row per draft resolution (2,223 rows, 1992–2026), with the countries that voted yes, no or abstain.
-- **Date downloaded:** 06-12-2026
+- **Content:** 2,223 voting records (1992–2026), including the countries that voted yes, no or abstained.
+- **Date downloaded:** 6 December 2026.
 
 ## Repository contents
 | File | Description |
@@ -23,7 +23,7 @@ Since 2011, Russia and China vote the same way more often than before, while Rus
 
 ## How to run
 1. Open `UNSC_voting_alignment.ipynb` in Google Colab (use the "Open in Colab" button at the top of the notebook).
-2. Run **Runtime → Restart and run all**. The notebook reads the CSV directly from this repository, so no file upload is needed.
+2. Run **Runtime → Restart and run all**. The notebook reads the CSV directly from this repository if no local copy is available. No manual upload is needed.
 
 ## Cleaning summary
 - One column per permanent member (China, France, Russia, UK, US), coded 0 = yes, 1 = no, 2 = abstention.
