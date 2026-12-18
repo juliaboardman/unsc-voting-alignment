@@ -13,7 +13,7 @@ Since 2011, Russia and China vote the same way more often than before, while Rus
 ## Data
 - **Source:** UN Peace and Security Data Hub, "Voting records of the United Nations Security Council" (DPPA, `DPPA-SCVOTES.csv`).
 - **Content:** one row per draft resolution (2,223 rows, 1992–2026), with the countries that voted yes, no or abstain.
-- **Date downloaded:** [DATE]
+- **Date downloaded:** 06-12-2026
 
 ## Repository contents
 | File | Description |
@@ -26,7 +26,8 @@ Since 2011, Russia and China vote the same way more often than before, while Rus
 2. Run **Runtime → Restart and run all**. The notebook reads the CSV directly from this repository, so no file upload is needed.
 
 ## Cleaning summary
-- One column per permanent member (China, France, Russia, UK, US), coded 0 = yes, 1 = no, 2 = abstain (categorical labels, not numbers).
-- 1,860 unanimous resolutions removed (nothing to compare).
-- 1 resolution with no recorded vote for France removed.
-- Final table of 362 non-unanimous votes.
+- One column per permanent member (China, France, Russia, UK, US), coded 0 = yes, 1 = no, 2 = abstention.
+- 1,860 unanimously adopted resolutions removed.
+- 363 non-unanimous records retained: 130 in 1992–2010 and 233 in 2011–2026.
+- One missing French vote in 1999, excluded only from comparisons involving France.
+- Alignment calculated using matching votes among valid observations for each country pair.
