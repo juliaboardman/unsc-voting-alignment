@@ -31,3 +31,10 @@ Since 2011, Russia and China vote the same way more often than before, while Rus
 - 363 non-unanimous records retained: 130 in 1992–2010 and 233 in 2011–2026.
 - One missing French vote in 1999, excluded only from comparisons involving France.
 - Alignment calculated using matching votes among valid observations for each country pair.
+- Alignment calculated using matching votes among valid observations for each country pair.
+
+## Packages
+pandas, numpy, matplotlib (the versions are printed in section 06 of the notebook).
+
+## Use of AI tools and outside help
+We used AI assistants (Claude and ChatGPT) to help with the code and with checking the numbers. We ran the notebook ourselves, checked its outputs, and can explain each step of the code.
